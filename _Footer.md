@@ -1,0 +1,1 @@
+<i> As this was the first meeting, the discussion was quite general. Expect more detailed stand-ups as the project progresses.</i>
