@@ -1,4 +1,4 @@
-<h1> 01-26-24 Standup: <h1>
+<h1> 01-26-24 Standup: </h1>
 4:00 - Meeting Intro and Group Reintroduction <br>
 4:02 - Project Topic Selection and Scope Discussion <br>
 4:04 - Individual Role Selection/Assignment (See readme.md for Role Description). <br>
