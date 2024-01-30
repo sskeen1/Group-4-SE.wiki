@@ -1,5 +1,5 @@
 01-26-24 Standup:
-4:00 - Meeting Intro and Group Reintroduction \n
+4:00 - Meeting Intro and Group Reintroduction <br>
 4:02 - Project Topic Selection and Scope Discussion
 4:04 - Individual Role Selection/Assignment (See readme.md for Role Description).
 4:07 - GitHub Formatting Discussion: readme.md and Wiki creation.
