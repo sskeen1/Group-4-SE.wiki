@@ -7,6 +7,3 @@
 4:13 - Questions: Good Meeting Times - Friday and Saturday discussed, subject to change. <br>
 4:15 - Closure: Miscellaneous discussion. <br>
 4:17 - End <br>
-
-# asdfg
-cool
