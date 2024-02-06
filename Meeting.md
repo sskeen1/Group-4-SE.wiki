@@ -5,8 +5,8 @@
 4:06 - Discussion of SRS Appendix Format and Requirements (See SRS Report for more info). <br>
 4:08 - Further discussion of usage of GH issues page and adding User Stories to wiki. <br>
 4:10 - Closing Questions <br>
-    -- Sprint 1 Endpoint: What is left and when we should wrap things up.<br>
-    -- Level of Detail for Further GitHub documentation (See this document, License and Commit Rules, and readme.md for examples).<br>
+<tb> -- Sprint 1 Endpoint: What is left and when we should wrap things up.<br>
+<tb> -- Level of Detail for Further GitHub documentation (See this document, License and Commit Rules, and readme.md for examples).<br>
 4:15 - Closure <br>
 <h1> 01-26-24 Standup </h1>
 4:00 - Meeting Intro and Group Reintroduction <br>
