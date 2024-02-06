@@ -3,7 +3,7 @@
 4:02 - Discussion of GitHub Requirements <br>
 4:03 - Allocation of SRS Report Diagram Creation
 4:06 - Discussion of SRS Appendix Format and Requirements (See SRS Report for more info).
-4:08 - Further discussion of usage of GH issues page and adding User Stories to wiki.
+4:08 - Further discussion of usage of GH issues page and adding User Stories to wiki. <br>
 4:10 - Closing Questions <br>
     -- Sprint 1 Endpoint: What is left and when we should wrap things up.<br>
     -- Level of Detail for Further GitHub documentation (See this document, License and Commit Rules, and readme.md for examples).<br>
