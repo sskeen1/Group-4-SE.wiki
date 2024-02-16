@@ -1,3 +1,10 @@
+<h1> 02-16-24 Standup </h1>
+5:15 - Meeting intr0 <br>
+5:17 - Allocation of Requirements Modeling Assignments <br>
+5:23 - Review of Sprint 2 requirements finished on Monday <br>
+5:25 - Discussion of Modeling Software <br>
+5:27 - Closing Questions <br>
+5:30 - Closure <br>
 <h1> 02-02-24 Standup </h1>
 4:00 - Meeting Intro <br>
 4:02 - Discussion of GitHub Requirements <br>
