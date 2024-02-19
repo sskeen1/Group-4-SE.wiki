@@ -1,6 +1,6 @@
 #0 - All Users
--I can sign up for a new account and enter my information
--I can log in to my account after it has been created and be routed to my respective page
+- I can sign up for a new account and enter my information
+- I can log in to my account after it has been created and be routed to my respective page
 
 #1 - Buyers on Scamazon
 - I browse all book listings on the site.
