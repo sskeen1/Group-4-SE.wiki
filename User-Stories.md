@@ -1,5 +1,8 @@
+#0 - All Users
+-I can sign up for a new account and enter my information
+-I can log in to my account after it has been created and be routed to my respective page
+
 #1 - Buyers on Scamazon
-- As a Buyer, I log in to my Scamazon account to access the storefront. 
 - I browse all book listings on the site.
 - I use the search functionality to find a specific title or author, and the search results provide relevant and easily accessible information, including book details, prices, and ratings.
 - Upon finding a book I want to purchase, I can add it to my cart with a single click
