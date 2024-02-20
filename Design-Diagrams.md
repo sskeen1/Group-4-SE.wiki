@@ -5,14 +5,21 @@
 
 # Component-Level Design Diagrams
 ### Top Level Component Diagram
-![Top_Level_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/df225f29-4fa8-4eb7-9ef0-0253f9a24605)
+![Top_Level_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/6f63d2ee-b52d-4d4b-ad98-bef4585924bc)
+
 
 ### Expanded Component Diagram
-![Expanded_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/fb9f360f-4517-490b-a85e-d05a99dde27e)
+![Expanded_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/1c6faea0-b8f6-44ae-a87b-7c12dd4f7329)
+
+
 ### Notifications Components
-![Notifications_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/89fe9464-0dcf-4e66-aef0-80943c0bbd1a)
+![Notifications_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/2087062f-2e20-4e5d-ac51-a975fab8c402)
+
+
 ### Listings Components
-![Listings_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/c6bacdf5-b652-40e6-80fa-be1e1af7a25b)
+![Listings_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/3815fa8a-1745-40d9-ac92-b7d993309c05)
+
+
 ### Users Components
-![Users_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/961b7ce2-aafb-4b71-88da-1eed19731f57)
+![Users_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/e9bea564-d1bb-448d-914a-7ff2f420e0f0)
 
