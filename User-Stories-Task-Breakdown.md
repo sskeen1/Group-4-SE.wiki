@@ -46,7 +46,7 @@
 - Provide users with the option to review and edit their order before final confirmation.
 - Upon confirmation, process the order and update inventory accordingly.
 
-# 8. As a buyer when satisfied with my selections, I proceed to the checkout page where the checkout page prompts me to confirm my shipping address, choose a payment method, and review my order one final time before confirmation.:
+# 8. As a seller, when I log in I view a dashboard page that has access to new listings and viewing existing listings:
 
 - Create a dashboard interface for sellers upon login.
 - Implement authentication to ensure only authorized users can access the seller dashboard.
