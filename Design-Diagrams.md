@@ -1,11 +1,12 @@
 # Architectural Design Diagram 
 ### Model View Controller Architecture
-![MVC_Architecture](https://github.com/sskeen1/Group-4-SE/assets/104337525/573b33ec-ab60-4849-937e-3484d03e60d9)
+
 
 
 # Component-Level Design Diagrams
 ### Top Level Component Diagram
-![Top_Level_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/293aa2d8-753e-4e4f-98aa-b07aa8ed7b58)
+![Top_Level_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/df225f29-4fa8-4eb7-9ef0-0253f9a24605)
+
 ### Expanded Component Diagram
 ![Expanded_Component_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/fb9f360f-4517-490b-a85e-d05a99dde27e)
 ### Notifications Components
