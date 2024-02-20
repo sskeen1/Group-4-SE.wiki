@@ -1,13 +1,13 @@
-# Scenario-based modeling: Use case diagrams
+# Scenario-based modeling:
 
 
-# Class-based modeling: UML class diagrams
+# Class-based modeling:
 
 
-# Functional-modeling: UML Sequence diagram for each user story
+# Functional-modeling:
 
 
-# Behavioral-modeling: UML State diagrams and activity diagrams for each user story
+# Behavioral-modeling:
 
 
 
