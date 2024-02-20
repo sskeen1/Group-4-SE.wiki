@@ -1,13 +1,13 @@
-# Scenario-based modeling:
+# Scenario-based modeling
 
 
-# Class-based modeling:
+# Class-based modeling
 
 
-# Functional-modeling:
+# Functional-modeling
 
 
-# Behavioral-modeling:
+# Behavioral-modeling
 
 
 
