@@ -1,7 +1,6 @@
 # Architectural Design Diagram 
 ### Model View Controller Architecture
-
-
+![MVC_Controller_Diagram](https://github.com/sskeen1/Group-4-SE/assets/104337525/20ca6ea4-4e4e-4d93-9d38-ff1676cafc96)
 
 # Component-Level Design Diagrams
 ### Top Level Component Diagram
