@@ -10,6 +10,7 @@
 
 
 # Behavioral-modeling
+`![New User Sign Up Activity Diagram](https://lucid.app/lucidchart/invitations/accept/inv_b25502b9-8456-45e0-9a47-f532b9542325)`
 
 
 
