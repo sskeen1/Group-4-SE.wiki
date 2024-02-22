@@ -9,8 +9,7 @@
 ![User_Class_](https://github.com/sskeen1/Group-4-SE/assets/155486172/41adf973-d444-465c-8c74-e3386cb10056)
 
 # Functional-modeling
-![diagram-export-2-21-2024-11_26_51-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/5b8a3093-255f-4632-ae46-defca56519fc)
-![diagram-export-2-21-2024-11_28_16-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/91e4d7f8-0160-4137-860a-cfcae403cceb)
+![diagram-export-2-21-2024-11_28_44-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/50dcb172-1820-43a1-8da7-7289f7d2ed09)
 
 # Behavioral-modeling
 ![New User Sign Up Activity Diagram](https://github.com/sskeen1/Group-4-SE/assets/80880723/56d4df14-bac4-4e88-87d0-3623dccde2fe)
