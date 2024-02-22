@@ -1,3 +1,5 @@
+
+[User stories table.pdf](https://github.com/sskeen1/Group-4-SE/files/14368259/User.stories.table.pdf)
 - As a user, I can sign up for a new account and enter my information
 - As a user, I can log in to my account after it has been created and be routed to my respective page
 - As a buyer, I browse all book listings on the site.
