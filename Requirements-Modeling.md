@@ -11,6 +11,7 @@
 # Functional-modeling
 ![diagram-export-2-21-2024-11_28_44-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/50dcb172-1820-43a1-8da7-7289f7d2ed09)
 ![diagram-export-2-21-2024-11_29_24-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/d7ac858d-971f-483f-8907-9fccc2c8fd84)
+![diagram-export-2-21-2024-11_30_49-PM](https://github.com/sskeen1/Group-4-SE/assets/80880723/5feb0588-35aa-4c9f-adf0-1fbe22da2f0b)
 
 # Behavioral-modeling
 ![New User Sign Up Activity Diagram](https://github.com/sskeen1/Group-4-SE/assets/80880723/56d4df14-bac4-4e88-87d0-3623dccde2fe)
