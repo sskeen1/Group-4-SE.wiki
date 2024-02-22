@@ -22,3 +22,40 @@
 ### Users Components
 ![Users_Components](https://github.com/sskeen1/Group-4-SE/assets/104337525/e9bea564-d1bb-448d-914a-7ff2f420e0f0)
 
+# Functional Modeling Diagrams
+### Account Creation
+![Account_Creation](https://github.com/sskeen1/Group-4-SE/assets/109312462/d81ba80e-2235-40b4-8461-31f102047bbc)
+
+### User Login
+
+### User Logout
+
+### Book Browsing
+
+### Add to Cart
+![Add_to_Cart](https://github.com/sskeen1/Group-4-SE/assets/109312462/0255ec6b-425f-47a4-a44b-b7e88d6069d6)
+
+### Viewing/Modifying Cart
+![View_Cart](https://github.com/sskeen1/Group-4-SE/assets/109312462/5579b94f-22a6-4cb8-b187-c68cc0169863)
+
+### Checkout
+![The_Annoying_One](https://github.com/sskeen1/Group-4-SE/assets/109312462/876ce278-a1de-428a-a2ae-56b6286b7f7e)
+
+### Listing Creation
+![Listing_Creation](https://github.com/sskeen1/Group-4-SE/assets/109312462/33314e82-a3a3-400f-b7aa-3315ab227daa)
+
+### Listing Modification
+![Listing_Modification](https://github.com/sskeen1/Group-4-SE/assets/109312462/7b506f48-7653-4e00-b3f1-2e83b9dd05bf)
+
+### Real-Time Payment
+![Real_Time_Payment](https://github.com/sskeen1/Group-4-SE/assets/109312462/f06fd625-4851-4239-89c9-3e738c70a8df)
+
+### Admin System Interactions
+![Admin_System_Interactions](https://github.com/sskeen1/Group-4-SE/assets/109312462/72d12d16-c415-49a6-a4fe-10d2251ed82e)
+
+
+
+
+
+
+
