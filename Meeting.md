@@ -1,5 +1,10 @@
+<h1> 02-24-24 Standup </h2>
+2:00 - Meeting Intro <br>
+2:02 - Discussion of Sprint 3 Structure and Goals (see issues page for more information).<br>
+2:03 - Assigned task to all group members: review relevant Django documentation prior to Monday meeting.<br>
+2:04 - CLosure.<br>
 <h1> 02-16-24 Standup </h1>
-5:15 - Meeting intr0 <br>
+5:15 - Meeting intro <br>
 5:17 - Allocation of Requirements Modeling Assignments <br>
 5:23 - Review of Sprint 2 requirements finished on Monday <br>
 5:25 - Discussion of Modeling Software <br>
