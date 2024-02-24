@@ -1,4 +1,4 @@
-<h1> 02-24-24 Standup </h2>
+<h1> 02-24-24 Standup </h1>
 2:00 - Meeting Intro <br>
 2:02 - Discussion of Sprint 3 Structure and Goals (see issues page for more information).<br>
 2:03 - Assigned task to all group members: review relevant Django documentation prior to Monday meeting.<br>
