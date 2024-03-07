@@ -1,7 +1,13 @@
+<h1> 03-02-24 Standup </h1>
+12:00 - Opening Discussion on Checkpoint Progress <br>
+12:01 -  Django SqlLit Database Integration <br>
+12:02 - User Authentication and Modeling <br>
+12:04 - Division of Duties set for Monday <br>
+12:06 - Closure <br>
 <h1> 02-24-24 Standup </h1>
 2:00 - Meeting Intro <br>
 2:02 - Discussion of Sprint 3 Structure and Goals (see issues page for more information).<br>
-2:03 - Assigned task to all group members: Review relevant Django documentation prior to Monday meeting.<br>
+2:03 - Assigned task to all group members: Review relevant Django documentation prior to Monday's meeting.<br>
 2:04 - Closure.<br>
 <h1> 02-16-24 Standup </h1>
 5:15 - Meeting intro <br>
