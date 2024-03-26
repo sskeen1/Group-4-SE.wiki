@@ -3,19 +3,19 @@
 - Create a sign-up form with fields for username, email, password, confirm password, and role (buyer or seller).
 - Implement frontend validation of email format and password matching.
 - Implement backend validation to ensure unique usernames and email.
-- Hash and securely store passwords in the MySQL database.
+- Hash and securely store passwords in the SQLite database.
 - Upon successful sign-up, redirect the user to the login page.
 
 # 2. As a user, I can log in to my account after it has been created and be routed to my respective page:
 
 -  Design a login form with fields for username and password.
-- Verify user credentials against stored data in the MySQL database.
+- Verify user credentials against stored data in the SQLite database.
 - Implement session management to keep users logged in across pages using Django’s user class.
 - Redirect users to their respective pages based on their role (buyer, seller, admin) upon successful login.
 
 # 3. As a buyer, I can browse all book listings on the site:
 
-- Fetch all book listings from the MySQL database.
+- Fetch all book listings from the SQLite database.
 - Design and implement a page to display book listings with relevant information such as title, author, and price from the corresponding listing.
 
 # 4. As a buyer, I use the search functionality to find a specific title or author:
@@ -56,7 +56,7 @@
 
 - Design a form allowing sellers to input book details, pricing, condition, and upload images.
 - Implement validation to ensure required fields are filled and data is correctly formatted.
-- Store listing information in the MySQL database upon submission.
+- Store listing information in the SQLite database upon submission.
 - Provide feedback to sellers upon successful listing creation.
 
 # 10. As a seller, I can access the dashboard to view, edit, and remove listings I have created:
