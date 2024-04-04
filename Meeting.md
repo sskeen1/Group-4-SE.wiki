@@ -1,3 +1,12 @@
+<h1> 04-04-24 Standup </h1>
+12:45 - Sprint-4 Requirements <br>
+12:47 - Seller Class Requirements <br>
+12:48 - Order Model Details <br>
+12:52 - Division of Duties <br>
+12:54 - Review <br>
+12:57 - Deployment Details <br>
+12:58 - Task Assignment <br>
+1:00 - Further Implementation Details <br>
 <h1> 03-02-24 Standup </h1>
 12:00 - Opening Discussion on Checkpoint Progress <br>
 12:01 -  Django SqlLit Database Integration <br>
